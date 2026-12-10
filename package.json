@@ -1,0 +1,18 @@
+{
+    "name": "@finnhicks52/simple-key-cache",
+    "version": "1.3.3",
+    "description": "Typed, zero-dependency TypeScript helper library for key cache (4faf13).",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "test": "node --test dist/**/*.test.js"
+    },
+    "keywords": [
+        "key-cache",
+        "typescript",
+        "dev"
+    ],
+    "author": "finnhicks52",
+    "license": "MIT"
+}
