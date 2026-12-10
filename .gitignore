@@ -1,0 +1,7 @@
+# finnhicks52 local ignores (4faf13)
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+.env.local
+*.log
